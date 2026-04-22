@@ -10,4 +10,4 @@ def index(request):
     return render(request, "main/index.html")
 
 def create_admin(request):
-    HttpResponse("REACHED.")
+    return HttpResponse("REACHED.")
