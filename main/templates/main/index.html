@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dog's Bio</title>
+    <link rel="stylesheet" href="{% static 'main/home_style.css' %}">
+</head>
+<body>
+    <h1>Welcome to The Dog's Bio!</h1>
+    <img src="{% static 'main/ava.jpg' %}" alt="Avatar" class="avatar">
+    <div class='content'>
+        <p>Well hi there! I'm a programmer from Ukraine who is currently learning django, aiogram, sqlalchemy etc. </p>
+        <div class="links">
+            <p>Here are some of my links:</p>
+            <p>Github: <a href="https://github.com/empty_username_00" target="_blank">empty_username_00</a></p>
+            <p>Telegram: <a href="https://t.me/empty_username_00" target="_blank">@empty_username_00</a></p>
+            <p>Gmail: <a href="mailto:dogcoder08@gmail.com" target="_blank">dogcoder08@gmail.com</a></p>
+        </div>
+        <p>You can check the <a href="{% url 'news' %}" class="news-link">news tab</a> to look at what I'm currently working at.</p>
+    </div>
+    <a href="https://t.me/empty_username_00" target="_blank"><button class="btn btn-warning btn-credits">Credits</button></a>
+    <a href="{% url 'news' %}"><button class="btn btn-news">News</button></a>
+</body>
+</html>

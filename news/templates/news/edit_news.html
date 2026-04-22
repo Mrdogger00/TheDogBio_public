@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit news</title>
+    {% load static %}
+    {{ form.media }}
+    <link rel="stylesheet" href="{% static 'main/home_style.css' %}">
+    <link rel="stylesheet" href="{% static 'news/news_style.css' %}">
+</head>
+<body>
+    <h1>Edit an article</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Save Changes</button>
+    </form>
+    <a href="{% url 'news' %}"><button>Back to news list</button></a>
+</body>
+</html>

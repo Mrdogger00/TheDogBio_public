@@ -1,0 +1,10 @@
+pycache/
+*.py[cod]
+*.pyo
+
+*.sqlite3
+db.sqlite3
+media/
+
+*.env
+*.log
