@@ -13,7 +13,7 @@ Personal biography site built with Django.
 - HTML / CSS
 
 ## Live Demo
-[thedogbio-2.onrender.com](посилання сюди)
+[thedogbio-2.onrender.com](https://thedogbio-2.onrender.com)
 
 ## Run locally
 git clone https://github.com/Mrdogger00/TheDogBio_public
